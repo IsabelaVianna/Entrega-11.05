@@ -1,0 +1,12 @@
+[
+  { "id": "1", "nome": "Civic", "marca": "Honda", "detalhes": "Motor 2.0 Turbo", "foto": "Civic.jpeg" },
+  { "id": "2", "nome": "Corolla", "marca": "Toyota", "detalhes": "Motor 2.0 Dynamic", "foto": "Corolla.jpeg" },
+  { "id": "3", "nome": "Golf GTI", "marca": "Volkswagen", "detalhes": "Motor 2.0 TSI", "foto": "Gti.jpeg" },
+  { "id": "4", "nome": "Mustang", "marca": "Ford", "detalhes": "Motor V8 5.0", "foto": "Mustang.jpeg" },
+  { "id": "5", "nome": "Camaro", "marca": "Chevrolet", "detalhes": "Motor V8 6.2", "foto": "Camaro.jpeg" },
+  { "id": "6", "nome": "911 Carrera", "marca": "Porsche", "detalhes": "Motor 3.0 Boxer", "foto": "Carrera.jpeg" },
+  { "id": "7", "nome": "A3 Sedan", "marca": "Audi", "detalhes": "Motor 2.0 TFSI", "foto": "A3.jpeg" },
+  { "id": "8", "nome": "BMW M3", "marca": "BMW", "detalhes": "Motor 3.0 Bi-Turbo", "foto": "bmw m3.jpeg" },
+  { "id": "9", "nome": "Ferrari F8", "marca": "Ferrari", "detalhes": "Motor V8 3.9", "foto": "F8.jpeg" },
+  { "id": "10", "nome": "Model S", "marca": "Tesla", "detalhes": "Elétrico | 1020cv", "foto": "model s.jpeg" }
+]
